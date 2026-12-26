@@ -1,0 +1,13 @@
+{
+  "name": "AURORA · Мир приключений",
+  "short_name": "AURORA",
+  "display": "standalone",
+  "start_url": "./",
+  "scope": "./",
+  "theme_color": "#087e77",
+  "background_color": "#f5f8fa",
+  "icons": [
+    { "src": "icon.png", "type": "image/png", "sizes": "512x512" },
+    { "src": "small.png", "type": "image/png", "sizes": "192x192" }
+  ]
+}
